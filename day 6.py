@@ -18,4 +18,4 @@ while True:
         break
     else:
         print("try again")
-        
+table = [[i*j for j in range(1,10)] for i in range(1,10)]
